@@ -11,8 +11,8 @@
     --preto:#0d0d0d;
     --preto-2:#161616;
     --cinza:#232323;
-    --dourado:#c9a227;
-    --dourado-claro:#e8c766;
+    --dourado:#d9d9d9;
+    --dourado-claro:#ffffff;
     --branco:#f5f1e6;
     --cinza-texto:#b9b3a4;
     --verde-wa:#25d366;
@@ -32,17 +32,18 @@
   /* ---------- TOPO / HERO ---------- */
   header{
     background:
-      radial-gradient(ellipse at top, rgba(201,162,39,.18), transparent 55%),
+      radial-gradient(ellipse at top, rgba(217,217,217,.18), transparent 55%),
       linear-gradient(180deg,#1a1a1a 0%, var(--preto) 100%);
     border-bottom:2px solid var(--dourado);
     text-align:center;
     padding:44px 18px 34px;
   }
   .logo-simbolo{
-    width:84px;height:84px;margin:0 auto 14px;
-    border:2px solid var(--dourado);border-radius:50%;
-    display:flex;align-items:center;justify-content:center;
-    font-size:40px;background:rgba(201,162,39,.08);
+    width:168px;height:auto;margin:0 auto 16px;
+    display:block;border-radius:18px;
+    border:2px solid var(--dourado);
+    box-shadow:0 8px 30px rgba(0,0,0,.55);
+    background:#fff;
   }
   header h1{
     font-size:2.1rem;letter-spacing:2px;text-transform:uppercase;
@@ -64,7 +65,7 @@
   .cta-hero{
     display:inline-block;margin-top:22px;background:var(--dourado);color:#111;
     font-weight:700;padding:13px 30px;border-radius:8px;font-size:1.05rem;
-    box-shadow:0 4px 18px rgba(201,162,39,.35);
+    box-shadow:0 4px 18px rgba(217,217,217,.35);
   }
   .cta-hero:active{transform:scale(.98)}
 
@@ -173,7 +174,7 @@
 
 <!-- ================= HERO ================= -->
 <header>
-  <div class="logo-simbolo">✂️</div>
+  <img class="logo-simbolo" src="logo-ws.png" alt="Logo da Barbearia WS">
   <h1>Barbearia <span>ws</span></h1>
   <p class="slogan">Estilo, precisão e aquele trato de respeito.</p>
   <div class="selo-bairro">💈 Barbearia · Vila União — Fortaleza</div>
